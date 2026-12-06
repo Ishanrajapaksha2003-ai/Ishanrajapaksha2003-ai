@@ -133,20 +133,21 @@ A fault-tolerant greenhouse monitoring and automation system developed as a grou
 ## 🏆 Certifications & Training
 
 
-## 🏆 AWS Academy Certifications
+
+### AWS Academy Graduate
 
 <p align="center">
-  <img src="IMAGE_URL_1" width="180" alt="Cloud Foundations"/>
+  <img src="https://github.com/user-attachments/assets/c9f20ab7-a029-47e1-b67d-b4bedfc2e598" width="180" alt="Cloud Foundations"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="IMAGE_URL_2" width="180" alt="Cloud Architecting"/>
+  <img src="https://github.com/user-attachments/assets/b1b6d869-62c8-4000-9f8e-63ef0f61da9d" width="180" alt="Cloud Architecting"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="IMAGE_URL_3" width="180" alt="Cloud Developing"/>
+  <img src="https://github.com/user-attachments/assets/b7004d7c-a4b6-4c9e-a5a3-52a0ec3ef83b" width="180" alt="Cloud Developing"/>
 </p>
 
 <p align="center">
-  AWS Academy Graduate – Cloud Foundations |
-  AWS Academy Graduate – Cloud Architecting |
-  AWS Academy Graduate – Cloud Developing
+  Cloud Foundations &nbsp; | &nbsp;
+  Cloud Architecting &nbsp; | &nbsp;
+  Cloud Developing
 </p>
 
 
