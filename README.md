@@ -132,19 +132,23 @@ A fault-tolerant greenhouse monitoring and automation system developed as a grou
 
 ## 🏆 Certifications & Training
 
-### AWS Academy Graduate
-<img width="601" height="601" alt="aws-academy-graduate-cloud-developing-training-badg (2)" src="https://github.com/user-attachments/assets/ca43a62f-3eea-400a-b983-0b2a77882451" />
-<img width="601" height="601" alt="aws-academy-graduate-cloud-architecting-training-ba" src="https://github.com/user-attachments/assets/977f4513-1ae7-49aa-a676-ca10fc532c6f" />
-<img width="601" height="601" alt="aws-academy-graduate-cloud-foundations-training-bad" src="https://github.com/user-attachments/assets/701b4633-d2eb-4c2c-ab8d-d89fc9e1694e" />
 
+## 🏆 AWS Academy Certifications
 
-![Cloud Foundations](https://img.shields.io/badge/AWS-Cloud_Foundations-FF9900?style=for-the-badge)
-![Cloud Architecting](https://img.shields.io/badge/AWS-Cloud_Architecting-FF9900?style=for-the-badge)
-![Cloud Developing](https://img.shields.io/badge/AWS-Cloud_Developing-FF9900?style=for-the-badge)
+<p align="center">
+  <img src="IMAGE_URL_1" width="180" alt="Cloud Foundations"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="IMAGE_URL_2" width="180" alt="Cloud Architecting"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="IMAGE_URL_3" width="180" alt="Cloud Developing"/>
+</p>
 
-- AWS Academy Graduate – Cloud Foundations
-- AWS Academy Graduate – Cloud Architecting
-- AWS Academy Graduate – Cloud Developing
+<p align="center">
+  AWS Academy Graduate – Cloud Foundations |
+  AWS Academy Graduate – Cloud Architecting |
+  AWS Academy Graduate – Cloud Developing
+</p>
+
 
 ### University of Moratuwa (CODL)
 
